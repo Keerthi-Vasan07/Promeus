@@ -1,0 +1,2 @@
+# Optional: PostgreSQL driver (only if DATABASE_URL points to PostgreSQL)
+psycopg2-binary>=2.9

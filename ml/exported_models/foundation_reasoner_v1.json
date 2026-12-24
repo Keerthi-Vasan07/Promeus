@@ -1,0 +1,11 @@
+{
+  "name": "promeus-foundation-reasoner",
+  "version": "1.0",
+  "type": "deterministic_rule_reasoner",
+  "description": "Frozen parameters of the agent's base reasoner. This artifact is SHA-256 hashed and verified before/after every adaptation experiment. Feedback never edits it; adaptation only changes memory and versioned policies.",
+  "safety_rms_g": 2.5,
+  "safety_temp_c": 90.0,
+  "transient_max_high_band_ratio": 0.25,
+  "default_observe_windows": 5,
+  "high_confidence": 0.9
+}

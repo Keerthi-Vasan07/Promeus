@@ -1,0 +1,38 @@
+{
+  "dataset": "synthetic (backend/edge/simulator.py) - NOT real sensor data",
+  "train_samples": 3000,
+  "test_samples": 800,
+  "float_test_accuracy": 0.99875,
+  "int8_test_accuracy": 0.99875,
+  "int8_float_agreement": 1.0,
+  "anomaly_rate_on_unseen_conditions": {
+    "startup_transient (unseen)": 0.935,
+    "shutdown_transient (unseen)": 0.955,
+    "steady_normal": 0.0,
+    "high_load_normal": 0.0,
+    "bearing_fault": 1.0,
+    "imbalance_fault": 1.0
+  },
+  "features": [
+    "rms",
+    "peak",
+    "crest_factor",
+    "kurtosis",
+    "skewness",
+    "dominant_freq_hz",
+    "spectral_centroid_hz",
+    "low_band_ratio",
+    "high_band_ratio",
+    "zero_cross_rate",
+    "temperature_norm",
+    "current_ratio"
+  ],
+  "model_static_stats": {
+    "parameters": 362,
+    "int8_weight_bytes": 336,
+    "int32_bias_bytes": 104,
+    "estimated_flash_bytes": 536,
+    "estimated_activation_arena_bytes": 166,
+    "note": "Computed from tensor shapes on the host; NOT a measurement on an MCU."
+  }
+}

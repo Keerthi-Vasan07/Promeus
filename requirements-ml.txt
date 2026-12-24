@@ -1,0 +1,2 @@
+# Optional: semantic embeddings (recommended). Downloads all-MiniLM-L6-v2 (~90 MB) on first use.
+sentence-transformers>=3.0

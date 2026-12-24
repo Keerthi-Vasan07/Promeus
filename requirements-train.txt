@@ -1,0 +1,3 @@
+# Optional: only for ml/training/train_torch.py and ml/quantization/export_tflite.py (TinyML deployment path)
+torch>=2.2
+tensorflow>=2.16
